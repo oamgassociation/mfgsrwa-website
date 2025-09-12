@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function About() {
   return (
     <div className="container mt-5">
@@ -55,7 +57,7 @@ export default function About() {
       <div className="text-center mb-5">
         <h2 className="mb-3">Join Us</h2>
         <p className="mb-3">We encourage all residents to actively participate in our meetings and programs.</p>
-        <a href="/contact" className="btn btn-primary btn-lg">Contact Us</a>
+        <Link to="/contact" className="btn btn-primary btn-lg">Contact Us</Link>
       </div>
     </div>
   );
