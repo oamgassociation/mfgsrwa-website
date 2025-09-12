@@ -1,12 +1,12 @@
 export default function ExecutiveCommittee() {
   const committeeMembers = [
-    { role: "President", name: "Mr. Abhishek Kumar Jha" },
-    { role: "Vice President", name: "Sana Laksham" },
-    { role: "Secretary", name: "Shivam Kumar Sinha" },
-    { role: "Treasurer", name: "Shailesh Goel" },
-    { role: "Member", name: "Prasanna Saligram" },
-    { role: "Member", name: "Shailesh Kumar Soni" },
-    { role: "Member", name: "Prince Pandey" },
+    { role: "President", name: "Mr. Abhishek Kumar Jha", photo: "/images/abhishek.jpg" },
+    { role: "Vice President", name: "Sana Laksham", photo: "/images/sana.jpg" },
+    { role: "Secretary", name: "Shivam Kumar Sinha", photo: "/images/shivam.jpg" },
+    { role: "Treasurer", name: "Shailesh Goel", photo: "/images/shailesh.jpg" },
+    { role: "Member", name: "Prasanna Saligram", photo: "/images/prasanna.jpg" },
+    { role: "Member", name: "Shailesh Kumar Soni", photo: "/images/shailesh_soni.jpg" },
+    { role: "Member", name: "Prince Pandey", photo: "/images/prince.jpg" },
   ];
 
   return (
@@ -17,12 +17,13 @@ export default function ExecutiveCommittee() {
           <div className="col-md-4 mb-4" key={index}>
             <div className="card shadow-sm h-100 border-0">
               <div className="card-body text-center">
-                <div
-                  className="rounded-circle bg-primary text-white mx-auto d-flex align-items-center justify-content-center mb-3"
-                  style={{ width: "80px", height: "80px", fontSize: "24px" }}
-                >
-                  {member.name.charAt(0)}
-                </div>
+                {/* Replace initials with photo */}
+                <img
+                  src={member.photo}
+                  alt={member.name}
+                  className="rounded-circle mb-3"
+                  style={{ width: "80px", height: "80px", objectFit: "cover" }}
+                />
                 <h5 className="card-title mb-1">{member.name}</h5>
                 <p className="text-muted">{member.role}</p>
               </div>
