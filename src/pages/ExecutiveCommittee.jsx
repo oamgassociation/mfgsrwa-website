@@ -1,7 +1,7 @@
 export default function ExecutiveCommittee() {
   const committeeMembers = [
     { role: "President", name: "Mr. Abhishek Kumar Jha", photo: "/images/abhishek.jpg" },
-    { role: "Vice President", name: "Sana Laksham", photo: "/images/sana.jpg" },
+    { role: "Vice President", name: "Sana Laksham", photo: "/images/lakshman.jpg" },
     { role: "Secretary", name: "Shivam Kumar Sinha", photo: "/images/shivam.jpg" },
     { role: "Treasurer", name: "Shailesh Goel", photo: "/images/shailesh.jpg" },
     { role: "Member", name: "Prasanna Saligram", photo: "/images/prasanna.jpg" },
