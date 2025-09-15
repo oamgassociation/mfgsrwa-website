@@ -28,6 +28,8 @@ export default function SelfHelp() {
 
   const forms = [
     { name: "NOC Application Form", link: "/forms/MFGSRWA_Construction NOCv1.pdf" },
+    { name: "MGRWA ByLaws", link: "/forms/MFGSRWA_Bylaws.pdf" },
+    { name: "MGRWA Construction Guidelines", link: "/forms/MFGSRWA-Construction Guidelines-v1.0.pdf" },
   ];
 
   return (
